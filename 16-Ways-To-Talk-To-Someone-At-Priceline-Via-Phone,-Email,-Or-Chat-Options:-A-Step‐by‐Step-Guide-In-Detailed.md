@@ -1,5 +1,5 @@
-📞 Toll-Free Phone Support ☎🔰+1-866 (829) 1591
-Call Priceline ☎🔰+1-866 (829) 1591 customer service directly using the official number: ☎🔰+1-866 (829) 1591. Available 24/7 for bookings, cancellations, flight changes, baggage issues and more.
+📞 Toll-Free Phone Support ☎🔰+1-844 (912) 3412
+Call Priceline ☎🔰+1-844 (912) 3412 customer service directly using the official number: ☎🔰+1-844 (912) 3412. Available 24/7 for bookings, cancellations, flight changes, baggage issues and more.
 
 ✉️ Email Support
 Send your queries to: support@aa.com or use the contact form on [aa.com/contact/forms](https://www.aa.com/contact/forms).
@@ -8,7 +8,7 @@ Send your queries to: support@aa.com or use the contact form on [aa.com/contact/
 Visit the Priceline official help page and access the live chat pop-up on the bottom-right of the screen. Agents are typically available during business hours.
 
 🧭 Step-by-Step Contact Methods (2025)
-Call toll-free: ☎🔰+1-866 (829) 1591
+Call toll-free: ☎🔰+1-844 (912) 3412
 Use the AA mobile app chat feature
 Email customer relations team
 Message through social media (X/Twitter @DeltaAir)
